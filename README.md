@@ -1,5 +1,7 @@
 # cheap-flights
 
+**English** | [中文](./README.zh-CN.md)
+
 A [Claude Code](https://claude.com/claude-code) skill that finds the cheapest realistic way to fly a route — and tells you which of its tricks actually worked.
 
 You give it origin, destination, dates, cabin, passengers and any airline preference. It prices them through Google Flights, then runs the flexibility levers a careful person would run by hand: nearby airports, flexible dates, split one-ways, and a separate Southwest check that Google Flights can't see. It reports which levers moved the price and which didn't.
