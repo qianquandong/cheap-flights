@@ -55,3 +55,5 @@ These are the known holes, stated plainly rather than discovered later.
 ## License
 
 MIT. Flight data comes from [`fli`](https://github.com/punitarani/fli) (MIT), which is not affiliated with Google.
+
+Maintained by [Jack Qian](https://aimanjack.com/).

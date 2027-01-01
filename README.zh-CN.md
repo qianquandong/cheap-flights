@@ -55,3 +55,5 @@ fli flights DFW PVG 2026-10-01 --return 2026-10-15 --bags 1 --exclude-basic --fo
 ## License
 
 MIT。航班数据来自 [`fli`](https://github.com/punitarani/fli)（MIT），与 Google 无关联。
+
+项目由 [Jack Qian](https://aimanjack.com/zh/) 维护。
